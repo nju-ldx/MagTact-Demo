@@ -10,6 +10,6 @@ This video shows how MagTact controls short-video playback in real time on an iP
 
 ## Demo Video
 
-[Download the demo video (MP4, 1080p, 1:33)](https://raw.githubusercontent.com/nju-ldx/MagTact-Demo/main/MagTact_Demo.mp4)
+[Download the demo video (MP4, 1080p, 1:28)](https://raw.githubusercontent.com/nju-ldx/MagTact-Demo/main/MagTact_Demo.mp4)
 
 If the download does not start, go to [MagTact_Demo.mp4](./MagTact_Demo.mp4) and select **Download raw file**.
